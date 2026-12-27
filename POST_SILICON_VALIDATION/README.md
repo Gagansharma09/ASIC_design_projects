@@ -1,10 +1,14 @@
 # FPGA tester for post-silicon validation
 
+[![Cora Z7-07S board setup](badges/cora-z7.svg)](#connect-the-board-to-jupyter) [![SystemVerilog RTL sources](badges/systemverilog.svg)](rtl/) [![FCLK0 target of 100 MHz in the Cora XDC](badges/clock.svg)](constraints/pattern_engine.xdc) [![All five RTL testbenches passed in simulation](badges/rtl-tests.svg)](#rtl-simulation-checks)
+
 A **Cora Z7-07S** drives the inputs of a physical logic IC and checks its response at a programmed clock edge. Python on the Zynq processor loads vectors and collects results. The FPGA handles the timing, so the interval between driving and sampling does not depend on Python execution speed.
 
 [Connect the board](#connect-the-board-to-jupyter) · [Wire the chip](#connect-the-74hc86) · [Change the timing probe](#gate-4-timing-connections) · [Choose RTL and constraints](#rtl-and-constraints) · [Check the AXI interface](#axi-registers)
 
-## Experiments
+<a name="experiments"></a>
+
+## 🧪 Experiments
 
 | Device | What was tested | Evidence |
 |:---|:---|:---|
@@ -14,7 +18,9 @@ The [RTL](rtl/) and [constraints](constraints/) implement the shared tester. Eac
 
 **What changed at 22 ns?** When the fixed input was low, both alternating patterns passed one million comparisons at 22 ns per vector. When the fixed input was high, both failed at 22 ns and passed at 24 ns. These periods apply to the full FPGA–breadboard–chip path. The [timing analysis](74HC86/README.md#gate-4-timing) explains how input reference measurements help estimate the gate contribution.
 
-## Connect the board to Jupyter
+<a name="connect-the-board-to-jupyter"></a>
+
+## 💻 Connect the board to Jupyter
 
 To inspect the experiment offline, open the [saved notebook](74HC86/hc86_tests.ipynb) or [report](74HC86/README.md). To repeat it on hardware, use a Cora Z7-07S with a compatible PYNQ Linux microSD image, an Ethernet connection, a breadboard, jumper wires and a 14-pin 74HC86.
 
@@ -36,7 +42,9 @@ pe = PatternEngine.from_bitstream(str(root / "bitstreams" / "pattern_engine.bit"
 print("Self-test passed", pe.selftest(rounds=2))
 ```
 
-## Connect the 74HC86
+<a name="connect-the-74hc86"></a>
+
+## 🔌 Connect the 74HC86
 
 > [!WARNING]
 > Disconnect power before moving a jumper. Use the **3.3 V** supply and the matching Cora bitstream. Keep 5 V off every Pmod signal. Never join two driven outputs or leave a ground jumper on an input that the FPGA will drive. Check the JA pin 1 marking and the IC notch before powering up.
@@ -82,7 +90,9 @@ result = hc86.test_gate(pe, gate, marking="74HC86")
 print("Complete", result["complete"])
 ```
 
-### Gate 4 timing connections
+<a name="gate-4-timing-connections"></a>
+
+### 🔁 Gate 4 timing connections
 
 Keep the same ground, supply and unused-input wiring as gate 4 above. Change the connections **with power off** between stages. The last column is the expected JA3 reading for the four drive requests `00, 01, 10, 11` in that order.
 
@@ -110,7 +120,9 @@ ch.run_stage(pe, stage, 4)
 
 If `ref_A` fails the 500 ns check on `11 → 01`, the final A level should be **0** while Y should be **1**. Verify where JA3 is connected before treating the failure as a chip defect. See [reference diagnosis](74HC86/README.md#diagnosing-a-reference-check-failure).
 
-## RTL and constraints
+<a name="rtl-and-constraints"></a>
+
+## 🧩 RTL and constraints
 
 The Cora implementation uses the Zynq processing system's AXI GP0 port. Five register slices pipeline the AXI channels. The bridge converts AXI3 transactions to AXI4-Lite register accesses. The engine then runs the stored vectors and reports counts and the first failure.
 
@@ -133,8 +145,10 @@ Select **one** build target and its matching constraints. The Cora tops use Xili
 
 The three XDC files are the original board constraints. They target a **10 ns FCLK0 period (100 MHz)** on the internal `clk` net. The standalone SDC was derived from that target for the core's external `clk` port. It defines only the clock. Before timing sign-off, supply the integration-specific input and output delays, clock uncertainty, drive and load. The board XDC and the core SDC apply to different top levels.
 
+<a name="rtl-simulation-checks"></a>
+
 <details>
-<summary>RTL simulation checks</summary>
+<summary>✅ RTL simulation checks</summary>
 
 Five testbenches from the OpenXC7 project passed with the original RTL. Icarus Verilog 13 rejected two enum assignments in the bridge, so the two tests that exercise it ran in Verilator 5.046.
 
@@ -150,7 +164,9 @@ The board testbench uses simulated PS7 and I/O behavior, including loopback and 
 
 </details>
 
-## AXI registers
+<a name="axi-registers"></a>
+
+## 📋 AXI registers
 
 The board driver uses a 4 KiB MMIO window at `0x43C00000`. These offsets apply to the full tester. **Never access MMIO with the LED-only design loaded.** It has no AXI slave. The AXI diagnostic uses the same ID as the tester, so confirm which bitstream you loaded before using the control registers.
 
@@ -167,7 +183,9 @@ The board driver uses a 4 KiB MMIO window at `0x43C00000`. These offsets apply t
 
 For the vector bit fields, loop operation and strobe timing, see [tester design](74HC86/README.md#tester-design).
 
-## Hardware references
+<a name="hardware-references"></a>
+
+## 📚 Hardware references
 
 - [Digilent Cora Z7 reference manual](https://media.distrelec.com/Web/Downloads/_t/ds/410-370-1_eng_tds.pdf) for Pmod orientation and voltage limits.
 - [Digilent Cora Z7-07S master XDC](https://github.com/Digilent/digilent-xdc/blob/master/Cora-Z7-07S-Master.xdc) for FPGA package pins.

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="186" height="34" viewBox="0 0 186 34" role="img" aria-labelledby="title">
+  <title id="title">Zero errors in 4,000,000 repeated functional comparisons</title>
+  <rect x=".5" y=".5" width="185" height="33" rx="10" fill="#F6F3FF" stroke="#C5B4F1"/>
+  <rect x="3" y="3" width="28" height="28" rx="7" fill="#6941AF"/>
+  <g transform="translate(7.4 7.4) scale(.8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M3 11V9c0-2.5 1.5-4 4-4h13m-4-4 4 4-4 4M21 13v2c0 2.5-1.5 4-4 4H4m4-4-4 4 4 4"/>
+  </g>
+  <text x="108" y="21.7" fill="#52348B" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13.5">Repeat errors · 0/4M</text>
+</svg>

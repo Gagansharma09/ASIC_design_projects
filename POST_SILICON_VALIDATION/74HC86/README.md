@@ -1,5 +1,7 @@
 # Post-silicon validation of a 74HC86 with a Cora Z7 FPGA
 
+[![74HC86 quad XOR gate pinout](badges/xor.svg)](#bench-and-wiring) [![16 of 16 truth-table checks passed across four gates](badges/truth-table.svg)](#functional-results) [![Zero errors in 4,000,000 repeated functional comparisons](badges/repeat.svg)](results/gate_summary.csv) [![Gate 4 FPGA launch to capture including wiring and chip, 18 to 23 ns](badges/gate4-path.svg)](#gate-4-timing)
+
 I built a SystemVerilog pattern engine on a **Digilent Cora Z7-07S** to test a physical **74HC86 quad XOR**. Python on the Zynq processor loads test vectors. The FPGA drives two inputs, samples the output at a programmed clock edge and records mismatches. I tested the four gates on one IC individually and used gate 4 to study timing.
 
 **All 16 truth-table checks passed.** The most revealing measurement came from changing how quickly the tester asked for the next answer. At **22 ns per vector**, both alternating patterns with the other input held low passed. With the other input held high, both patterns produced errors at 22 ns and passed at **24 ns**. These thresholds describe the complete bench setup.
@@ -20,7 +22,9 @@ The two sets of four million comparisons used different patterns and timing on t
 
 [Shared tester and connection guide](../README.md) · [RTL](../rtl/) · [Constraints](../constraints/) · [Jupyter notebook](hc86_tests.ipynb) · [Result files](results/)
 
-## Tester design
+<a name="tester-design"></a>
+
+## 🧩 Tester design
 
 ```mermaid
 flowchart TD
@@ -61,7 +65,9 @@ At 100 MHz, a vector with `period=100` and `strobe=50` lasts 1 µs and samples 5
 
 </details>
 
-## Bench and wiring
+<a name="bench-and-wiring"></a>
+
+## 🔌 Bench and wiring
 
 | Item | Setup |
 |---|---|
@@ -100,7 +106,9 @@ Pin numbers refer to the 14-pin device viewed from above. In each row, JA1 and J
 
 In both reference stages, disconnect JA3 from pin 11 before moving it. Only the input probe shares a drive node. Verify the final swap visually because XOR is symmetric. A correct truth table cannot confirm the swap.
 
-## Functional results
+<a name="functional-results"></a>
+
+## 🧪 Functional results
 
 The expected output is **Y = A ⊕ B**. Each gate should report high only when the two inputs differ.
 
@@ -120,16 +128,18 @@ The expected output is **Y = A ⊕ B**. Each gate should report high only when t
 
 The long test forms a 1,000-vector block by repeating and truncating the 255-step sequence, then loops that block 1,000 times per gate. At the default 100 MHz clock, the period is 1 µs and the sample offset is 500 ns. This checks repeatability at a generous settling time. The switching sweep below uses much shorter periods.
 
-### Could the tester catch an error?
+<a name="could-the-tester-catch-an-error"></a>
+
+### 🔎 Could the tester catch an error?
 
 A separate gate 4 run produced the following four observations. The first two requests passed, so stopping after those would have missed the problem.
 
 | Requested AB | Expected Y | Captured Y | Result |
 |:---:|:---:|:---:|:---:|
-| `00` | 0 | 0 | Pass |
-| `01` | 1 | 1 | Pass |
-| `10` | 1 | 0 | Fail |
-| `11` | 0 | 1 | Fail |
+| `00` | 0 | 0 | ✅ Pass |
+| `01` | 1 | 1 | ✅ Pass |
+| `10` | 1 | 0 | ❌ Fail |
+| `11` | 0 | 1 | ❌ Fail |
 
 Both failures occurred when **A was requested high**. The captured output followed B, exactly as it would for `0 XOR B`. The operator reported a physical stuck-at-zero test. The recorded pattern is consistent with A held low. It cannot by itself distinguish a wiring fault, incorrect drive or an internal device fault. The test routine stops after a failed truth table to avoid interpreting a bad setup as timing data.
 
@@ -198,7 +208,9 @@ assert signature(0xF * bit for bit in expected) == 0x53BE
 
 </details>
 
-## Gate 4 timing
+<a name="gate-4-timing"></a>
+
+## ⏱️ Gate 4 timing
 
 The tester sweeps the wait time between launching a new input and sampling the expected output. That interval includes the FPGA pins, breadboard wiring and the XOR gate. To estimate the gate contribution, I repeated the measurement with the sense wire at the relevant input pin.
 
@@ -251,7 +263,9 @@ Both differences are below the effective 1–2 ns step size. **No input-path asy
 
 For `00 ↔ 11`, Y should remain low. For `01 ↔ 10`, Y should remain high. The FPGA saw no incorrect levels in either direction at the tested offsets from 10 to 120 ns. Short pulses could still occur before the first sample, between sample times or below the receiver's detection threshold.
 
-## Switching rate
+<a name="switching-rate"></a>
+
+## 📈 Switching rate
 
 For each pattern the tester alternated between two input pairs, sampled at the end of each vector and confirmed a passing setting over one million comparisons. The longest failing period and the shortest confirmed period bracket the observed transition between failing and passing settings.
 
@@ -264,7 +278,9 @@ For each pattern the tester alternated between two input pairs, sampled at the e
 
 One complete Y cycle takes two vectors. At 22 ns per vector the tester applies `1000 / 22 ≈ 45.5` million vectors per second, corresponding to `500 / 22 ≈ 22.7 MHz` at Y. The frequency column follows from the programmed alternation. The sweep establishes a tested rate for this signal path, leaving the IC's standalone maximum frequency unknown.
 
-## Comparison with published specifications
+<a name="comparison-with-published-specifications"></a>
+
+## 📑 Comparison with published specifications
 
 The marking `74HC86` alone cannot identify the supplier of this sample. The TI and Nexperia parts below serve as references.
 
@@ -281,7 +297,9 @@ The reference tables use a 50 pF load and defined voltage crossing points. The b
 
 **What remains open.** The experiment did not measure DC input thresholds, output drive levels, power, rise or fall times, or variations across chips and operating conditions. To validate the delay estimate, probe the DUT input and output together with a calibrated oscilloscope, control the load and supply, and compare the 50% crossings for the same eight transitions.
 
-## Reproducing the experiment
+<a name="reproducing-the-experiment"></a>
+
+## 🔁 Reproducing the experiment
 
 Open [hc86_tests.ipynb](hc86_tests.ipynb) to inspect the original code, saved gate tests, timing measurements and plots. The [shared setup guide](../README.md#connect-the-board-to-jupyter) covers the board environment and required files.
 
@@ -343,7 +361,9 @@ The original workflow writes per-gate JSON and CSV files to `hc86_data/`, stage 
 
 </details>
 
-### Diagnosing a reference check failure
+<a name="diagnosing-a-reference-check-failure"></a>
+
+### 🛠️ Diagnosing a reference check failure
 
 During setup the `ref_A` check failed on `11 → 01` at 500 ns. At the end of that transition A is low but XOR is high. This makes the transition useful for checking the sense connection before interpreting any timing results. The later successful A reference run gave the 13–14 ns rising and 14–15 ns falling brackets used above.
 
@@ -355,7 +375,9 @@ During setup the `ref_A` check failed on `11 → 01` at 500 ns. At the end of th
 
 A pattern can have multiple causes. For example, an A-low fault and probing B directly both give `0, 1, 0, 1`. Check the wiring and test mode before diagnosing the silicon.
 
-## Result files
+<a name="result-files"></a>
+
+## 📂 Result files
 
 These files transcribe the reported results into machine-readable summaries. They preserve the distinction between the baseline run, the separate fault observation, and inferred timing. The [notebook](hc86_tests.ipynb) preserves the displayed outputs. To regenerate the full error-rate curves from scratch, use the original per-strobe logs from the board. The summary CSVs contain only the reported boundaries.
 
@@ -367,7 +389,9 @@ These files transcribe the reported results into machine-readable summaries. The
 | [Gate 4 switching](results/gate4_switching.csv) | Four alternating patterns, boundary periods, rates and confirmation counts |
 | [Timing plot](results/gate4_timing.svg) | Interval chart drawn from the eight timing summary rows |
 
-## References
+<a name="references"></a>
+
+## 📚 References
 
 - [Texas Instruments SN74HC86, SCLS100F](https://www.ti.com/lit/ds/symlink/sn74hc86.pdf) — pin functions, section 6.6 switching characteristics and section 7 measurement conditions.
 - [Nexperia 74HC86 and 74HCT86, Rev. 7](https://assets.nexperia.com/documents/data-sheet/74HC_HCT86.pdf) — 74HC86 rows in Table 7 and measurement points in Table 8.

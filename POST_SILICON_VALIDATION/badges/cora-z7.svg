@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="34" viewBox="0 0 136 34" role="img" aria-labelledby="title">
+  <title id="title">Cora Z7-07S board setup</title>
+  <rect x=".5" y=".5" width="135" height="33" rx="10" fill="#EEF6FF" stroke="#A0C4EF"/>
+  <rect x="3" y="3" width="28" height="28" rx="7" fill="#1459AA"/>
+  <g transform="translate(7.4 7.4) scale(.8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="4" y="4" width="16" height="16" rx="3"/><rect x="9" y="9" width="6" height="6" rx="1"/><path d="M8 1v3m4-3v3m4-3v3m-8 16v3m4-3v3m4-3v3M1 8h3m-3 4h3m-3 4h3m16-8h3m-3 4h3m-3 4h3"/>
+  </g>
+  <text x="83" y="21.7" fill="#13467D" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13.5">Cora Z7-07S</text>
+</svg>

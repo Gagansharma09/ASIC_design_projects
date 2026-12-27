@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="159" height="34" viewBox="0 0 159 34" role="img" aria-labelledby="title">
+  <title id="title">FCLK0 target of 100 MHz in the Cora XDC</title>
+  <rect x=".5" y=".5" width="158" height="33" rx="10" fill="#FFF6E8" stroke="#EDC38D"/>
+  <rect x="3" y="3" width="28" height="28" rx="7" fill="#A14B0C"/>
+  <g transform="translate(7.4 7.4) scale(.8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M1 18h4V6h7v12h7V6h4"/>
+  </g>
+  <text x="94.5" y="21.7" fill="#823B0F" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13.5">FCLK0 · 100 MHz</text>
+</svg>

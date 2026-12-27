@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="142" height="34" viewBox="0 0 142 34" role="img" aria-labelledby="title">
+  <title id="title">74HC86 quad XOR gate pinout</title>
+  <rect x=".5" y=".5" width="141" height="33" rx="10" fill="#EEF6FF" stroke="#A0C4EF"/>
+  <rect x="3" y="3" width="28" height="28" rx="7" fill="#1459AA"/>
+  <g transform="translate(7.4 7.4) scale(.8)" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M6 4Q12 12 6 20Q17 20 21 12Q17 4 6 4ZM2.5 4Q8.5 12 2.5 20M.5 8h4m-4 8h4M21 12h2.5"/>
+  </g>
+  <text x="86" y="21.7" fill="#13467D" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-weight="bold" font-size="13.5">74HC86 · XOR</text>
+</svg>
