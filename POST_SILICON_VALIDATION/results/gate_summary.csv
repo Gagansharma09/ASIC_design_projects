@@ -1,0 +1,5 @@
+gate,pin_a,pin_b,pin_y,y_00,y_01,y_10,y_11,atpg_comparisons,atpg_mismatches,lfsr_responses,lfsr_mismatches,signature_hex,repeated_comparisons,repeated_mismatches
+1,1,2,3,0,1,1,0,3,0,255,0,0x7F0E,1000000,0
+2,4,5,6,0,1,1,0,3,0,255,0,0x7F0E,1000000,0
+3,9,10,8,0,1,1,0,3,0,255,0,0x7F0E,1000000,0
+4,12,13,11,0,1,1,0,3,0,255,0,0x7F0E,1000000,0

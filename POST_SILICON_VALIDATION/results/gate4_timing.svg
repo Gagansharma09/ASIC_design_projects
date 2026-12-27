@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="650" viewBox="0 0 1120 650" role="img" aria-labelledby="title desc">
+<title id="title">Gate 4 timing by input transition</title>
+<desc id="desc">Blue circles show the mean of the measured sampling brackets for the entire test path. Orange diamonds show the estimated gate delay after subtracting the input reference. The intervals span 18 to 23 ns and 4 to 10 ns respectively. The values appear in the accompanying table.</desc>
+<rect width="1120" height="650" rx="16" fill="#ffffff"/>
+<text x="36" y="46" fill="#132c3e" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" text-anchor="start">Gate 4 timing by input transition</text>
+<text x="1084" y="45" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" text-anchor="end">74HC86   /   3.3 V nominal</text>
+<circle cx="46" cy="84" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<text x="66" y="91" fill="#1758a6" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" text-anchor="start">Measured path, FPGA to FPGA</text>
+<path d="M524 75 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<text x="544" y="91" fill="#a8430a" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" text-anchor="start">Inferred gate delay after reference subtraction</text>
+<line x1="36" y1="110" x2="1084" y2="110" stroke="#dce5ee" stroke-width="1"/>
+<text x="36" y="142" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" text-anchor="start">Input AB</text>
+<text x="183" y="142" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" text-anchor="start">Y</text>
+<rect x="26" y="157" width="1068" height="47" rx="5" fill="#f3f7fb"/>
+<rect x="26" y="255" width="1068" height="47" rx="5" fill="#f3f7fb"/>
+<rect x="26" y="353" width="1068" height="47" rx="5" fill="#f3f7fb"/>
+<rect x="26" y="451" width="1068" height="47" rx="5" fill="#f3f7fb"/>
+<line x1="260" y1="158" x2="260" y2="551" stroke="#dce5ee" stroke-width="1.5"/>
+<text x="260" y="142" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500" text-anchor="middle">0 ns</text>
+<line x1="292" y1="158" x2="292" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="324" y1="158" x2="324" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="356" y1="158" x2="356" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="388" y1="158" x2="388" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="420" y1="158" x2="420" y2="551" stroke="#dce5ee" stroke-width="1.5"/>
+<text x="420" y="142" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500" text-anchor="middle">5 ns</text>
+<line x1="452" y1="158" x2="452" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="484" y1="158" x2="484" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="516" y1="158" x2="516" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="548" y1="158" x2="548" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="580" y1="158" x2="580" y2="551" stroke="#dce5ee" stroke-width="1.5"/>
+<text x="580" y="142" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500" text-anchor="middle">10 ns</text>
+<line x1="612" y1="158" x2="612" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="644" y1="158" x2="644" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="676" y1="158" x2="676" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="708" y1="158" x2="708" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="740" y1="158" x2="740" y2="551" stroke="#dce5ee" stroke-width="1.5"/>
+<text x="740" y="142" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500" text-anchor="middle">15 ns</text>
+<line x1="772" y1="158" x2="772" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="804" y1="158" x2="804" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="836" y1="158" x2="836" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="868" y1="158" x2="868" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="900" y1="158" x2="900" y2="551" stroke="#dce5ee" stroke-width="1.5"/>
+<text x="900" y="142" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500" text-anchor="middle">20 ns</text>
+<line x1="932" y1="158" x2="932" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="964" y1="158" x2="964" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="996" y1="158" x2="996" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="1028" y1="158" x2="1028" y2="551" stroke="#e9eff4" stroke-width="0.9"/>
+<line x1="1060" y1="158" x2="1060" y2="551" stroke="#dce5ee" stroke-width="1.5"/>
+<text x="1060" y="142" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="500" text-anchor="middle">25 ns</text>
+<text x="36" y="187" fill="#132c3e" font-family="Menlo,DejaVu Sans Mono,monospace" font-size="20" font-weight="600" text-anchor="start">00 → 01</text>
+<text x="175" y="187" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start">rise</text>
+<line x1="868" y1="180" x2="900" y2="180" stroke="#1758a6" stroke-width="4"/>
+<line x1="868" y1="171" x2="868" y2="189" stroke="#1758a6" stroke-width="2.7"/>
+<line x1="900" y1="171" x2="900" y2="189" stroke="#1758a6" stroke-width="2.7"/>
+<circle cx="884.0" cy="180" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<line x1="420" y1="180" x2="484" y2="180" stroke="#a8430a" stroke-width="4"/>
+<line x1="420" y1="171" x2="420" y2="189" stroke="#a8430a" stroke-width="2.7"/>
+<line x1="484" y1="171" x2="484" y2="189" stroke="#a8430a" stroke-width="2.7"/>
+<path d="M452.0 171 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<text x="36" y="236" fill="#132c3e" font-family="Menlo,DejaVu Sans Mono,monospace" font-size="20" font-weight="600" text-anchor="start">00 → 10</text>
+<text x="175" y="236" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start">rise</text>
+<line x1="900" y1="229" x2="932" y2="229" stroke="#1758a6" stroke-width="4"/>
+<line x1="900" y1="220" x2="900" y2="238" stroke="#1758a6" stroke-width="2.7"/>
+<line x1="932" y1="220" x2="932" y2="238" stroke="#1758a6" stroke-width="2.7"/>
+<circle cx="916.0" cy="229" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<line x1="452" y1="229" x2="516" y2="229" stroke="#a8430a" stroke-width="4"/>
+<line x1="452" y1="220" x2="452" y2="238" stroke="#a8430a" stroke-width="2.7"/>
+<line x1="516" y1="220" x2="516" y2="238" stroke="#a8430a" stroke-width="2.7"/>
+<path d="M484.0 220 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<text x="36" y="285" fill="#132c3e" font-family="Menlo,DejaVu Sans Mono,monospace" font-size="20" font-weight="600" text-anchor="start">01 → 00</text>
+<text x="175" y="285" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start">fall</text>
+<line x1="836" y1="278" x2="868" y2="278" stroke="#1758a6" stroke-width="4"/>
+<line x1="836" y1="269" x2="836" y2="287" stroke="#1758a6" stroke-width="2.7"/>
+<line x1="868" y1="269" x2="868" y2="287" stroke="#1758a6" stroke-width="2.7"/>
+<circle cx="852.0" cy="278" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<line x1="388" y1="278" x2="452" y2="278" stroke="#a8430a" stroke-width="4"/>
+<line x1="388" y1="269" x2="388" y2="287" stroke="#a8430a" stroke-width="2.7"/>
+<line x1="452" y1="269" x2="452" y2="287" stroke="#a8430a" stroke-width="2.7"/>
+<path d="M420.0 269 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<text x="36" y="334" fill="#132c3e" font-family="Menlo,DejaVu Sans Mono,monospace" font-size="20" font-weight="600" text-anchor="start">01 → 11</text>
+<text x="175" y="334" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start">fall</text>
+<line x1="868" y1="327" x2="900" y2="327" stroke="#1758a6" stroke-width="4"/>
+<line x1="868" y1="318" x2="868" y2="336" stroke="#1758a6" stroke-width="2.7"/>
+<line x1="900" y1="318" x2="900" y2="336" stroke="#1758a6" stroke-width="2.7"/>
+<circle cx="884.0" cy="327" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<line x1="420" y1="327" x2="484" y2="327" stroke="#a8430a" stroke-width="4"/>
+<line x1="420" y1="318" x2="420" y2="336" stroke="#a8430a" stroke-width="2.7"/>
+<line x1="484" y1="318" x2="484" y2="336" stroke="#a8430a" stroke-width="2.7"/>
+<path d="M452.0 318 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<text x="36" y="383" fill="#132c3e" font-family="Menlo,DejaVu Sans Mono,monospace" font-size="20" font-weight="600" text-anchor="start">10 → 00</text>
+<text x="175" y="383" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start">fall</text>
+<line x1="868" y1="376" x2="900" y2="376" stroke="#1758a6" stroke-width="4"/>
+<line x1="868" y1="367" x2="868" y2="385" stroke="#1758a6" stroke-width="2.7"/>
+<line x1="900" y1="367" x2="900" y2="385" stroke="#1758a6" stroke-width="2.7"/>
+<circle cx="884.0" cy="376" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<line x1="388" y1="376" x2="452" y2="376" stroke="#a8430a" stroke-width="4"/>
+<line x1="388" y1="367" x2="388" y2="385" stroke="#a8430a" stroke-width="2.7"/>
+<line x1="452" y1="367" x2="452" y2="385" stroke="#a8430a" stroke-width="2.7"/>
+<path d="M420.0 367 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<text x="36" y="432" fill="#132c3e" font-family="Menlo,DejaVu Sans Mono,monospace" font-size="20" font-weight="600" text-anchor="start">10 → 11</text>
+<text x="175" y="432" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start">fall</text>
+<line x1="868" y1="425" x2="900" y2="425" stroke="#1758a6" stroke-width="4"/>
+<line x1="868" y1="416" x2="868" y2="434" stroke="#1758a6" stroke-width="2.7"/>
+<line x1="900" y1="416" x2="900" y2="434" stroke="#1758a6" stroke-width="2.7"/>
+<circle cx="884.0" cy="425" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<line x1="420" y1="425" x2="484" y2="425" stroke="#a8430a" stroke-width="4"/>
+<line x1="420" y1="416" x2="420" y2="434" stroke="#a8430a" stroke-width="2.7"/>
+<line x1="484" y1="416" x2="484" y2="434" stroke="#a8430a" stroke-width="2.7"/>
+<path d="M452.0 416 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<text x="36" y="481" fill="#132c3e" font-family="Menlo,DejaVu Sans Mono,monospace" font-size="20" font-weight="600" text-anchor="start">11 → 01</text>
+<text x="175" y="481" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start">rise</text>
+<line x1="932" y1="474" x2="996" y2="474" stroke="#1758a6" stroke-width="4"/>
+<line x1="932" y1="465" x2="932" y2="483" stroke="#1758a6" stroke-width="2.7"/>
+<line x1="996" y1="465" x2="996" y2="483" stroke="#1758a6" stroke-width="2.7"/>
+<circle cx="957.6" cy="474" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<line x1="452" y1="474" x2="548" y2="474" stroke="#a8430a" stroke-width="4"/>
+<line x1="452" y1="465" x2="452" y2="483" stroke="#a8430a" stroke-width="2.7"/>
+<line x1="548" y1="465" x2="548" y2="483" stroke="#a8430a" stroke-width="2.7"/>
+<path d="M493.6 465 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<text x="36" y="530" fill="#132c3e" font-family="Menlo,DejaVu Sans Mono,monospace" font-size="20" font-weight="600" text-anchor="start">11 → 10</text>
+<text x="175" y="530" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="400" text-anchor="start">rise</text>
+<line x1="964" y1="523" x2="996" y2="523" stroke="#1758a6" stroke-width="4"/>
+<line x1="964" y1="514" x2="964" y2="532" stroke="#1758a6" stroke-width="2.7"/>
+<line x1="996" y1="514" x2="996" y2="532" stroke="#1758a6" stroke-width="2.7"/>
+<circle cx="980.0" cy="523" r="7.5" fill="#1758a6" stroke="white" stroke-width="1.8"/>
+<line x1="516" y1="523" x2="580" y2="523" stroke="#a8430a" stroke-width="4"/>
+<line x1="516" y1="514" x2="516" y2="532" stroke="#a8430a" stroke-width="2.7"/>
+<line x1="580" y1="514" x2="580" y2="532" stroke="#a8430a" stroke-width="2.7"/>
+<path d="M548.0 514 l9 9 -9 9 -9 -9 Z" fill="#a8430a" stroke="white" stroke-width="1.5"/>
+<line x1="36" y1="568" x2="1084" y2="568" stroke="#dce5ee" stroke-width="1"/>
+<text x="36" y="599" fill="#132c3e" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="500" text-anchor="start">Bars show the reported timing brackets. Symbols show the mean midpoint or the corrected estimate.</text>
+<text x="36" y="628" fill="#476174" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="400" text-anchor="start">Each transition was swept over 10 rounds. The brackets describe the sampling grid and observed outcomes.</text>
+</svg>

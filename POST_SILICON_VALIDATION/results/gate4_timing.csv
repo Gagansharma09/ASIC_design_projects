@@ -1,0 +1,9 @@
+a_start,b_start,a_end,b_end,y_edge,rounds,path_lo_ns,path_hi_ns,path_midpoint_mean_ns,path_midpoint_sd_ns,inferred_lo_ns,inferred_hi_ns,inferred_estimate_ns
+0,0,0,1,rise,10,19,20,19.50,0.00,5,7,6.0
+0,0,1,0,rise,10,20,21,20.50,0.00,6,8,7.0
+0,1,0,0,fall,10,18,19,18.50,0.00,4,6,5.0
+0,1,1,1,fall,10,19,20,19.50,0.00,5,7,6.0
+1,0,0,0,fall,10,19,20,19.50,0.00,4,6,5.0
+1,0,1,1,fall,10,19,20,19.50,0.00,5,7,6.0
+1,1,0,1,rise,10,21,23,21.80,0.48,6,9,7.3
+1,1,1,0,rise,10,22,23,22.50,0.00,8,10,9.0

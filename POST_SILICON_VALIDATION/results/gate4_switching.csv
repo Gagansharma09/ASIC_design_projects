@@ -1,0 +1,5 @@
+a_first,b_first,a_second,b_second,longest_failing_period_ns,shortest_confirmed_period_ns,vector_rate_mvectors_s,nominal_y_mhz,confirmed_samples,confirmed_errors
+0,0,1,0,20,22,45.5,22.7,1000000,0
+0,1,1,1,22,24,41.7,20.8,1000000,0
+0,0,0,1,20,22,45.5,22.7,1000000,0
+1,0,1,1,22,24,41.7,20.8,1000000,0

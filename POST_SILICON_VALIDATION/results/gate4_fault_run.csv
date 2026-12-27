@@ -1,0 +1,5 @@
+requested_a,requested_b,expected_y,captured_y,result
+0,0,0,0,PASS
+0,1,1,1,PASS
+1,0,1,0,FAIL
+1,1,0,1,FAIL
