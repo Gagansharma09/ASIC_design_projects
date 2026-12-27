@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="600" viewBox="0 0 1060 600" role="img" aria-labelledby="title desc">
+<title id="title">Cora Z7 to 74HC86, gate 4, normal wiring</title>
+<desc id="desc">Top view with notch up. JA6 supplies pin 14, JA5 grounds pin 7, JA1 drives pin 12, JA2 drives pin 13 and JA3 senses pin 11. Ground pins 1, 2, 4, 5, 9 and 10. Leave 3, 6 and 8 open.</desc>
+<rect width="1060" height="600" rx="14" fill="#fafcfe"/>
+<text x="38" y="49" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#142e43" font-weight="700" font-size="30">Gate 4  /  Normal wiring</text>
+<text x="1022" y="49" font-family="Arial, Helvetica, sans-serif" text-anchor="end" fill="#516679" font-weight="600" font-size="20">Cora Z7-07S    ·    Pmod JA</text>
+<line x1="38" y1="74" x2="1022" y2="74" stroke="#d3dfe7" stroke-width="2"/>
+<text x="38" y="111" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#516679" font-weight="700" font-size="16">BREADBOARD</text>
+<text x="460" y="111" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#516679" font-weight="700" font-size="16">TOP VIEW</text>
+<text x="1022" y="111" font-family="Arial, Helvetica, sans-serif" text-anchor="end" fill="#516679" font-weight="700" font-size="16">CONNECTION</text>
+<rect x="348" y="135" width="224" height="389" rx="17" fill="#142e43"/>
+<rect x="356" y="143" width="208" height="373" rx="11" fill="#233f50"/>
+<path d="M438 135 A22 22 0 0 0 482 135 Z" fill="#fafcfe"/>
+<circle cx="372" cy="157" r="4" fill="#ffffff"/>
+<text transform="translate(468 335) rotate(-90)" font-family="Arial,Helvetica,sans-serif" text-anchor="middle" font-size="25" font-weight="700" letter-spacing="3" fill="#d7e7f1">74HC86</text>
+<rect x="318" y="166" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="396" y="182" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">1A</text>
+<text x="298" y="183" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">1</text>
+<text x="38" y="182" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#142e43" font-weight="700" font-size="18">GND</text>
+<line x1="157" y1="176" x2="272" y2="176" stroke="#516679" stroke-width="2.5"/>
+<circle cx="157" cy="176" r="4" fill="#516679"/>
+<rect x="318" y="217" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="396" y="233" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">1B</text>
+<text x="298" y="234" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">2</text>
+<text x="38" y="233" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#142e43" font-weight="700" font-size="18">GND</text>
+<line x1="157" y1="227" x2="272" y2="227" stroke="#516679" stroke-width="2.5"/>
+<circle cx="157" cy="227" r="4" fill="#516679"/>
+<rect x="318" y="268" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="396" y="284" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">1Y</text>
+<text x="298" y="285" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">3</text>
+<text x="38" y="284" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#516679" font-weight="500" font-size="18">Leave open</text>
+<line x1="250" y1="278" x2="272" y2="278" stroke="#9baebc" stroke-width="2"/>
+<circle cx="250" cy="278" r="5" fill="#9baebc"/>
+<circle cx="250" cy="278" r="3" fill="#ffffff"/>
+<rect x="318" y="319" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="396" y="335" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">2A</text>
+<text x="298" y="336" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">4</text>
+<text x="38" y="335" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#142e43" font-weight="700" font-size="18">GND</text>
+<line x1="157" y1="329" x2="272" y2="329" stroke="#516679" stroke-width="2.5"/>
+<circle cx="157" cy="329" r="4" fill="#516679"/>
+<rect x="318" y="370" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="396" y="386" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">2B</text>
+<text x="298" y="387" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">5</text>
+<text x="38" y="386" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#142e43" font-weight="700" font-size="18">GND</text>
+<line x1="157" y1="380" x2="272" y2="380" stroke="#516679" stroke-width="2.5"/>
+<circle cx="157" cy="380" r="4" fill="#516679"/>
+<rect x="318" y="421" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="396" y="437" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">2Y</text>
+<text x="298" y="438" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">6</text>
+<text x="38" y="437" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#516679" font-weight="500" font-size="18">Leave open</text>
+<line x1="250" y1="431" x2="272" y2="431" stroke="#9baebc" stroke-width="2"/>
+<circle cx="250" cy="431" r="5" fill="#9baebc"/>
+<circle cx="250" cy="431" r="3" fill="#ffffff"/>
+<rect x="318" y="472" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="396" y="488" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">GND</text>
+<text x="298" y="489" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">7</text>
+<text x="38" y="488" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#142e43" font-weight="700" font-size="18">JA5  ·  GND</text>
+<line x1="157" y1="482" x2="272" y2="482" stroke="#516679" stroke-width="2.5"/>
+<circle cx="157" cy="482" r="4" fill="#516679"/>
+<rect x="572" y="166" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="526" y="182" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">VCC</text>
+<text x="626" y="183" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">14</text>
+<line x1="650" y1="176" x2="807" y2="176" stroke="#a33436" stroke-width="3"/>
+<circle cx="807" cy="176" r="5" fill="#a33436"/>
+<path d="M650 176 l14 -8 v16 Z" fill="#a33436"/>
+<text x="833" y="182" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#a33436" font-weight="700" font-size="19">JA6   ·   3.3 V</text>
+<rect x="572" y="217" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="526" y="233" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">4B</text>
+<text x="626" y="234" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">13</text>
+<line x1="650" y1="227" x2="807" y2="227" stroke="#6f3da3" stroke-width="3"/>
+<circle cx="807" cy="227" r="5" fill="#6f3da3"/>
+<path d="M650 227 l14 -8 v16 Z" fill="#6f3da3"/>
+<text x="833" y="233" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#6f3da3" font-weight="700" font-size="19">JA2   ·   B drive</text>
+<rect x="572" y="268" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="526" y="284" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">4A</text>
+<text x="626" y="285" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">12</text>
+<line x1="650" y1="278" x2="807" y2="278" stroke="#1958a9" stroke-width="3"/>
+<circle cx="807" cy="278" r="5" fill="#1958a9"/>
+<path d="M650 278 l14 -8 v16 Z" fill="#1958a9"/>
+<text x="833" y="284" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#1958a9" font-weight="700" font-size="19">JA1   ·   A drive</text>
+<rect x="572" y="319" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="526" y="335" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">4Y</text>
+<text x="626" y="336" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">11</text>
+<line x1="650" y1="329" x2="807" y2="329" stroke="#007763" stroke-width="3"/>
+<circle cx="807" cy="329" r="5" fill="#007763"/>
+<path d="M803 329 l-14 -8 v16 Z" fill="#007763"/>
+<text x="833" y="335" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#007763" font-weight="700" font-size="19">JA3   ·   Y sense</text>
+<rect x="572" y="370" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="526" y="386" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">3B</text>
+<text x="626" y="387" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">10</text>
+<line x1="650" y1="380" x2="807" y2="380" stroke="#516679" stroke-width="2.5"/>
+<circle cx="807" cy="380" r="4" fill="#516679"/>
+<text x="833" y="386" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#516679" font-weight="700" font-size="19">GND</text>
+<rect x="572" y="421" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="526" y="437" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">3A</text>
+<text x="626" y="438" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">9</text>
+<line x1="650" y1="431" x2="807" y2="431" stroke="#516679" stroke-width="2.5"/>
+<circle cx="807" cy="431" r="4" fill="#516679"/>
+<text x="833" y="437" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#516679" font-weight="700" font-size="19">GND</text>
+<rect x="572" y="472" width="30" height="20" rx="3" fill="#9cb1bd"/>
+<text x="526" y="488" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#ffffff" font-weight="600" font-size="18">3Y</text>
+<text x="626" y="489" font-family="Arial, Helvetica, sans-serif" text-anchor="middle" fill="#142e43" font-weight="700" font-size="19">8</text>
+<line x1="650" y1="482" x2="675" y2="482" stroke="#9baebc" stroke-width="2"/>
+<circle cx="675" cy="482" r="5" fill="#9baebc"/>
+<circle cx="675" cy="482" r="3" fill="#ffffff"/>
+<text x="833" y="488" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#516679" font-weight="500" font-size="19">Leave open</text>
+<line x1="38" y1="548" x2="1022" y2="548" stroke="#d3dfe7" stroke-width="2"/>
+<text x="38" y="580" font-family="Arial, Helvetica, sans-serif" text-anchor="start" fill="#142e43" font-weight="600" font-size="18">Power off before moving jumpers. All GND points share the JA5 ground rail.</text>
+</svg>
