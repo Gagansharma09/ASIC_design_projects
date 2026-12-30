@@ -8,14 +8,13 @@ A collection of projects covering digital design, SystemVerilog, ASIC design, em
 
 ## Projects
 ### 1. Sensor Outlier Detection(improved)@SCL 0.8un pdk 
-### 2. CMOS BASED 2 STAGE PROGRAMMBLE GAIN AMPLIFIER @0.8un pdk 
-### 3. Earth quake Detection System using zynq based FPga
-### 4. Uart DV and RTL to gds @ 130nm pdk 
+### 2. Earth quake Detection System using zynq based FPga
+### 3. Uart DV and RTL to gds @ 130nm pdk 
 
 
 <a name="5-post-silicon-validation-with-a-cora-z7-07s"></a>
 
-### 5. 🔬 [Post-silicon validation with a Cora Z7-07S](POST_SILICON_VALIDATION/README.md)
+### 4. 🔬 [Post-silicon validation with a Cora Z7-07S](POST_SILICON_VALIDATION/README.md)
 
 [![Cora Z7-07S board setup](POST_SILICON_VALIDATION/badges/cora-z7.svg)](POST_SILICON_VALIDATION/README.md#connect-the-board-to-jupyter) [![SystemVerilog RTL sources](POST_SILICON_VALIDATION/badges/systemverilog.svg)](POST_SILICON_VALIDATION/rtl/) [![74HC86 quad XOR gate pinout](POST_SILICON_VALIDATION/74HC86/badges/xor.svg)](POST_SILICON_VALIDATION/74HC86/README.md#bench-and-wiring) [![16 of 16 truth-table checks passed across four gates](POST_SILICON_VALIDATION/74HC86/badges/truth-table.svg)](POST_SILICON_VALIDATION/74HC86/README.md#functional-results)
 
